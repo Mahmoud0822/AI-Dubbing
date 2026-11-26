@@ -1,0 +1,36 @@
+# Exclude files and folders not needed in the image
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+*.log
+*.sqlite3
+
+# Outputs and uploads generated at runtime
+uploads/
+outputs/
+app/outputs/
+app/uploads/
+
+# Tests and docs
+*.md
+*.pdf
+*.bat
+*.ps1
+
+# Local tools and temp
+.temp/
+.tmp/
+.cache/
+
+# Large optional assets if not required
+win_arm64-wheels-main/
+ffmpeg-7.1.1/
+espeak-ng-master/
+
+# Node modules (if any)
+node_modules/

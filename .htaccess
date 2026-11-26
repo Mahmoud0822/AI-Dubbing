@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteBase /
+RewriteRule ^(static/.+)$ - [L]
+RewriteRule ^(media/.+)$ - [L]
+RewriteRule ^(.*)$ / [QSA,L]

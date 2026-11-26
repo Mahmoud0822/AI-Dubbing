@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Dubbing Platform - Professional Voice Synthesis</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-microphone-alt"></i>
+                <h1>AI Dubbing Platform</h1>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#voices" class="nav-link">Demo</a>
+                
+                <button id="themeToggle" class="btn-secondary" style="padding: 0.4rem 0.8rem;">
+                    <i class="fas fa-moon"></i>
+                    Theme
+                </button>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Hero Section -->
+            <section class="hero" id="home">
+                <h2>Transform Your Content with <span class="gradient-text">AI-Powered Dubbing</span></h2>
+                <p>Professional voice synthesis, translation, and dubbing to create multilingual content in minutes, not hours.</p>
+            </section>
+
+            <!-- Features Cards -->
+            <section class="section features-band" id="features">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-wave-square"></i></div>
+                        <h4>Speech Recognition</h4>
+                        <p>High-accuracy transcription using Whisper/Faster-Whisper.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-language"></i></div>
+                        <h4>AI Translation</h4>
+                        <p>Multi-language translation via Helsinki-NLP models.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-microphone"></i></div>
+                        <h4>Voice Synthesis</h4>
+                        <p>Natural-sounding TTS with speed and pitch controls.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-magic"></i></div>
+                        <h4>Smart Alignment</h4>
+                        <p>Intelligent timing synchronization for perfect lip-sync dubbing.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-closed-captioning"></i></div>
+                        <h4>Subtitle Generation</h4>
+                        <p>Auto-created subtitles: SRT, VTT, ASS with bilingual support.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-cloud"></i></div>
+                        <h4>Cloud & On-Premise</h4>
+                        <p>Deploy in the cloud or locally for complete data control.</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Media Upload Section -->
+            <section id="media-upload" class="section">
+                <h3><i class="fas fa-upload"></i> Upload Media</h3>
+                <p class="muted">Upload an audio or video file for dubbing</p>
+                <div class="upload-container">
+                    <div class="upload-area" id="mediaUploadArea" onclick="document.getElementById('mediaFile').click()">
+                        <i class="fas fa-file-audio"></i>
+                        <i class="fas fa-film" style="margin-left: 5px;"></i>
+                        <p>Click to upload or drag and drop</p>
+                        <p class="small">Supports .mp3 (up to 100MB) and .mp4 (up to 500MB) files</p>
+                        <input type="file" id="mediaFile" accept=".mp3,.mp4" style="display: none;">
+                    </div>
+                    <div id="fileInfo" class="file-info" style="display: none; margin-top: 1rem;"></div>
+                </div>
+            </section>
+
+            <!-- Voice Selection (Only Amy and Norman) -->
+            <section id="voices" class="section">
+                <h3><i class="fas fa-users"></i> Available Voices</h3>
+                <p class="muted" style="margin-bottom: 0.75rem;">Click on a voice to select it for dubbing.</p>
+                <div class="voices-grid" id="voicesGrid">
+                    <div class="voice-card loading">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Loading voices...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Video Dubbing section removed as per request. Premiere section remains the primary workflow. -->
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>AI Dubbing Platform</h4>
+                    <p class="muted">Professional AI-powered voice synthesis and dubbing platform.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Features</h4>
+                    <ul>
+                        <li>Speech Recognition</li>
+                        <li>AI Translation</li>
+                        <li>Voice Synthesis</li>
+                        <li>Smart Alignment</li>
+                    </ul>
+                </div>
+                
+            </div>
+            <div class="footer-bottom">
+                <p class="muted">&copy; 2025 AI Dubbing Platform. Built with <span style="color:#ef4444">❤</span> for AI communities.</p>
+            </div>
+        </footer>
+        <button id="supportFab" class="fab-button" title="Need help?">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="/static/app.js?v=4"></script>
+</body>
+</html>

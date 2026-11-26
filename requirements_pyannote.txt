@@ -1,0 +1,12 @@
+# Pyannote audio dependencies
+pyannote.audio==3.1.1
+pyannote.core==5.0.1
+pyannote.database==5.0.1
+
+# Additional dependencies for speaker diarization
+torch>=2.0.0
+torchaudio>=2.0.0
+librosa>=0.10.0
+soundfile>=0.12.1
+huggingface-hub>=0.16.4
+numpy<2.0.0  # Required for compatibility with pyannote.audio
